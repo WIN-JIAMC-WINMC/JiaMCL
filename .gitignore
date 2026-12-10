@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.spec.bak
+
+# 日志与运行输出
+*.log
+run_out.txt
+run_err.txt
+
+# 敏感配置：真实密码只留本地
+server/api/config.local.php
+.env
+
+# 用户数据与登录令牌
+config.json
+accounts.json
+*.token
+
+# 系统
+.DS_Store
+Thumbs.db
